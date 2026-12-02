@@ -17,6 +17,7 @@ Otevřít, `Ctrl+A`, `Ctrl+C` a vložit v Gmailu do *Nastavení → Obecné → 
 | Viktor Wildner, DiS. (druhé číslo) | https://oftalmed.github.io/podpis/wildner-2/ |
 | Virtuální asistent | https://oftalmed.github.io/podpis/asistent/ |
 | Vánoční GIF FNUSA (ručně přidaná stránka, mimo build.py) | https://oftalmed.github.io/podpis/fnusa-vanoce/ |
+| Vánoční GIF FNUSA, 567 px (ručně přidaná stránka, mimo build.py) | https://oftalmed.github.io/podpis/fnusa-vanoce-567/ |
 
 ## Proč to takhle je
 
