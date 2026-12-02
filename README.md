@@ -18,6 +18,8 @@ Otevřít, `Ctrl+A`, `Ctrl+C` a vložit v Gmailu do *Nastavení → Obecné → 
 | Virtuální asistent | https://oftalmed.github.io/podpis/asistent/ |
 | Vánoční GIF FNUSA (ručně přidaná stránka, mimo build.py) | https://oftalmed.github.io/podpis/fnusa-vanoce/ |
 | Vánoční GIF FNUSA, 567 px (ručně přidaná stránka, mimo build.py) | https://oftalmed.github.io/podpis/fnusa-vanoce-567/ |
+| Vánoční GIF FNUSA, delší verze 567 px (ručně přidaná stránka, mimo build.py) | https://oftalmed.github.io/podpis/fnusa-vanoce-567-delsi/ |
+| Vánoční GIF FNUSA, delší verze 480 px (ručně přidaná stránka, mimo build.py) | https://oftalmed.github.io/podpis/fnusa-vanoce-480-delsi/ |
 
 ## Proč to takhle je
 
